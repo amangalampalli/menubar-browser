@@ -58,4 +58,4 @@ This repository currently targets a personal workflow, but contributions are wel
 3. Run through basic smoke tests (launch, resize popover, update URL, verify reload) before opening a pull request.
 
 ## License
-This project does not yet include an explicit license. Until one is added, treat it as "all rights reserved" by the author.
+You may use this software under the MIT License. If you use this software to make new software, please acknowledge this, that's all!
